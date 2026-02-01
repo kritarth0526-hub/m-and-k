@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 2-Year Meeting Anniversary, Misha!</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #ff9a9e, #fecfef);
+            color: #333;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+        .container {
+            max-width: 600px;
+            margin: 100px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #e91e63;
+            font-size: 2.5em;
+        }
+        p {
+            font-size: 1.2em;
+            line-height: 1.6;
+        }
+        .heart {
+            position: absolute;
+            color: #ff4081;
+            font-size: 2em;
+            animation: float 3s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        button {
+            background: #e91e63;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1.2em;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+        button:hover {
+            background: #c2185b;
+        }
+        .confetti {
+            position: absolute;
+            width: 10px;
+            height: 10px;
+            background: #ffeb3b;
+            animation: confetti-fall 2s linear infinite;
+        }
+        @keyframes confetti-fall {
+            0% { transform: translateY(-100vh) rotate(0deg); }
+            100% { transform: translateY(100vh) rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Happy 2-Year Meeting Anniversary, Misha! 💖</h1>
+        <p>Two years ago, our paths crossed, and my world got a little brighter. You've been my crush from day one, and I can't wait to see what tomorrow brings. Here's to many more adventures together!</p>
+        <p>With all my love,</p>
+        <p>[Your Name]</p>
+        <button onclick="celebrate()">Click for a Cute Surprise! 🎉</button>
+    </div>
+
+    <!-- Floating hearts -->
+    <div class="heart" style="left: 10%; animation-delay: 0s;">❤️</div>
+    <div class="heart" style="left: 20%; animation-delay: 1s;">💕</div>
+    <div class="heart" style="left: 30%; animation-delay: 2s;">💖</div>
+    <div class="heart" style="left: 40%; animation-delay: 0.5s;">💗</div>
+    <div class="heart" style="left: 50%; animation-delay: 1.5s;">💓</div>
+    <div class="heart" style="left: 60%; animation-delay: 2.5s;">💘</div>
+    <div class="heart" style="left: 70%; animation-delay: 0.8s;">💝</div>
+    <div class="heart" style="left: 80%; animation-delay: 1.8s;">💞</div>
+    <div class="heart" style="left: 90%; animation-delay: 2.2s;">💟</div>
+
+    <script>
+        function celebrate() {
+            // Create confetti burst
+            for (let i = 0; i < 50; i++) {
+                const confetti = document.createElement('div');
+                confetti.className = 'confetti';
+                confetti.style.left = Math.random() * 100 + '%';
+                confetti.style.animationDelay = Math.random() * 2 + 's';
+                document.body.appendChild(confetti);
+                setTimeout(() => confetti.remove(), 2000);
+            }
+            // Optional: Play a sound (uncomment if you add an audio file)
+            // const audio = new Audio('celebration.mp3');
+            // audio.play();
+        }
+    </script>
+</body>
+</html>
